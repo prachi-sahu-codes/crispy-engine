@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_eligibilities",
+  "info": {
+    "displayName": "Eligibility"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

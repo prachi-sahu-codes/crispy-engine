@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_shared_itineraries",
+  "info": {
+    "displayName": "Itinerary"
+  },
+  "options": {},
+  "attributes": {
+    "day": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "additionalDesc": {
+      "type": "text"
+    },
+    "note": {
+      "type": "text"
+    },
+    "details": {
+      "type": "component",
+      "component": "shared.itinerary-day-detail",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

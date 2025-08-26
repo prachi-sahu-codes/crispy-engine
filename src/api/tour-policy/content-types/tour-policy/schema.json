@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tour_policies",
+  "info": {
+    "singularName": "tour-policy",
+    "pluralName": "tour-policies",
+    "displayName": "tour-policy"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "policies": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.eligibility",
+      "repeatable": true
+    },
+    "subtitle": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true
+    }
+  }
+}

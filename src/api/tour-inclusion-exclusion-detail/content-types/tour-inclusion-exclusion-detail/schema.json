@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tour_inclusion_exclusion_details",
+  "info": {
+    "singularName": "tour-inclusion-exclusion-detail",
+    "pluralName": "tour-inclusion-exclusion-details",
+    "displayName": "tour-inclusion-exclusion-detail"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "inclusion": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.eligibility",
+      "repeatable": true
+    },
+    "exclusion": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.eligibility",
+      "repeatable": true
+    }
+  }
+}

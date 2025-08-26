@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_hero_texts",
+  "info": {
+    "displayName": "HeroText",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "primary": {
+      "type": "string"
+    },
+    "emphasized": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

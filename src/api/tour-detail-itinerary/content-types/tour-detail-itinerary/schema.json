@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tour_detail_itineraries",
+  "info": {
+    "singularName": "tour-detail-itinerary",
+    "pluralName": "tour-detail-itineraries",
+    "displayName": "tour-detail-itinerary"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "itinerary": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.itinerary",
+      "repeatable": true
+    }
+  }
+}

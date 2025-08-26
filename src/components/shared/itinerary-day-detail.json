@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_shared_itinerary_day_details",
+  "info": {
+    "displayName": "ItineraryDayDetail"
+  },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "string",
+      "required": false
+    },
+    "text": {
+      "type": "text",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

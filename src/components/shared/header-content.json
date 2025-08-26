@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_header_contents",
+  "info": {
+    "displayName": "headerContent"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subTitle": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

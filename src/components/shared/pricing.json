@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_shared_pricings",
+  "info": {
+    "displayName": "Pricing"
+  },
+  "options": {},
+  "attributes": {
+    "currency": {
+      "type": "string",
+      "required": true
+    },
+    "originalPrice": {
+      "type": "integer",
+      "required": true
+    },
+    "discountPercentage": {
+      "type": "integer"
+    },
+    "discountedPrice": {
+      "type": "integer",
+      "required": true
+    },
+    "taxesIncluded": {
+      "type": "boolean",
+      "required": true
+    },
+    "perPerson": {
+      "type": "boolean",
+      "required": true
+    }
+  },
+  "config": {}
+}

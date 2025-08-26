@@ -1,0 +1,50 @@
+{
+  "kind": "collectionType",
+  "collectionName": "destination_lists",
+  "info": {
+    "singularName": "destination-list",
+    "pluralName": "destination-lists",
+    "displayName": "destination-list"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "headerContent": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.header-content",
+      "repeatable": false
+    },
+    "destinationsList": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.destinations",
+      "repeatable": true
+    },
+    "descriptionSection": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.content-block",
+      "repeatable": false,
+      "required": true
+    }
+  }
+}

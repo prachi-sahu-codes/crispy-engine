@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "reach_out_links",
+  "info": {
+    "singularName": "reach-out-link",
+    "pluralName": "reach-out-links",
+    "displayName": "Reach-out Link"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "links": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.link",
+      "repeatable": true,
+      "required": true
+    }
+  }
+}

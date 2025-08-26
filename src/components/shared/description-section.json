@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_description_sections",
+  "info": {
+    "displayName": "DescriptionSection"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string",
+      "required": true
+    },
+    "SubTitle": {
+      "type": "string",
+      "required": true
+    },
+    "Description": {
+      "type": "text",
+      "required": true
+    }
+  },
+  "config": {}
+}

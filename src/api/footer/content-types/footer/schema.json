@@ -1,0 +1,34 @@
+{
+  "kind": "collectionType",
+  "collectionName": "footers",
+  "info": {
+    "singularName": "footer",
+    "pluralName": "footers",
+    "displayName": "footer"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "legal_and_attribution_section": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::legal-and-attribution-section.legal-and-attribution-section"
+    },
+    "reach_out_link": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::reach-out-link.reach-out-link"
+    },
+    "social_link": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::social-link.social-link"
+    }
+  }
+}

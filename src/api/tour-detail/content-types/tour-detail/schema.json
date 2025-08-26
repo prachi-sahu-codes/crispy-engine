@@ -1,0 +1,81 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tour_details",
+  "info": {
+    "singularName": "tour-detail",
+    "pluralName": "tour-details",
+    "displayName": "tour-detail"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "headerContent": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.content-block",
+      "repeatable": false,
+      "required": true
+    },
+    "duration": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.duration",
+      "repeatable": false,
+      "required": true
+    },
+    "guideLanguage": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true
+    },
+    "price": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.pricing",
+      "repeatable": false,
+      "required": true
+    },
+    "images": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.grid-images",
+      "repeatable": true
+    },
+    "features": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.features-included",
+      "repeatable": true
+    }
+  }
+}

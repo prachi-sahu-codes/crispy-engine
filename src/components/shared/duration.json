@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_durations",
+  "info": {
+    "displayName": "Duration"
+  },
+  "options": {},
+  "attributes": {
+    "days": {
+      "type": "string",
+      "required": true
+    },
+    "night": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

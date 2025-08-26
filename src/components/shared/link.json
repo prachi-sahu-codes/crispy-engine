@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_links",
+  "info": {
+    "displayName": "Link",
+    "icon": "link"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "string",
+      "required": false
+    },
+    "Url": {
+      "type": "string",
+      "default": "#",
+      "required": true,
+      "unique": true
+    }
+  },
+  "config": {}
+}

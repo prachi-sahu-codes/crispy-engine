@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "legal_and_attribution_sections",
+  "info": {
+    "singularName": "legal-and-attribution-section",
+    "pluralName": "legal-and-attribution-sections",
+    "displayName": "Legal & Attribution Section"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "address": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.link",
+      "repeatable": false,
+      "required": true
+    },
+    "copyright": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.link",
+      "repeatable": false,
+      "required": true
+    },
+    "legalities": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.link",
+      "repeatable": true
+    }
+  }
+}
